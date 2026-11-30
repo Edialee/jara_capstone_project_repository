@@ -1,0 +1,11 @@
+version: 2
+
+sources:
+  - name: raw_jara
+    database: JARA
+    schema: RAW_JARA
+    tables:
+      - name: deliveries
+      - name: riders
+      - name: customers
+      - name: weekly_tickets_volume_category
